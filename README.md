@@ -22,7 +22,6 @@ A highly optimized, production-ready, and secure REST API for a modern Inventory
 
 | Action / Module | Admin | Manager | Staff |
 | :--- | :---: | :---: | :---: |
-| **User/Access Management** | ✅ | ❌ | ❌ |
 | **Catalog (Category, Product, Supplier) - View** | ✅ | ✅ | ✅ |
 | **Catalog - Create / Update** | ✅ | ✅ | ❌ |
 | **Catalog - Delete / Restore** | ✅ | ❌ | ❌ |
